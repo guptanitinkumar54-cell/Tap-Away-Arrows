@@ -1,0 +1,21 @@
+TAP AWAY ARROWS - APK BUILD GUIDE
+
+Yeh project Android APK banane ke liye Capacitor + GitHub Actions ke saath taiyar kiya gaya hai.
+Is environment mein Android SDK/Gradle available nahi hai, isliye APK yahin compile nahi ki gayi.
+
+APK banane ke steps:
+1. GitHub.com par sign in karein.
+2. New repository banayein, naam: tap-away-arrows
+3. Is ZIP ke andar ke saare project files repository mein upload karein (including hidden .github folder).
+4. GitHub repository mein Actions tab kholein.
+5. Agar prompt aaye to 'I understand my workflows, go ahead and enable them' select karein.
+6. Left side 'Build Tap Away Arrows APK' workflow select karein.
+7. 'Run workflow' dabayein, phir green 'Run workflow' confirm karein.
+8. Build complete hone par workflow run kholein.
+9. Neeche Artifacts mein 'tap-away-arrows-debug-apk' download karein.
+10. ZIP extract karein. app-debug.apk Android phone par install karein.
+
+Note:
+- Debug APK testing/install ke liye hai; Play Store release ke liye signed release build alag banana hota hai.
+- Pehli build mein dependencies download hongi, isliye internet aur GitHub Actions enabled hona chahiye.
+- Game ke source code ko build se pehle change nahi kiya gaya, sirf Android packaging files add ki gayi hain.

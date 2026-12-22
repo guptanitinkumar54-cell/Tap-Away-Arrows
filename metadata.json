@@ -1,0 +1,6 @@
+{
+  "name": "Tap Away Arrows – Puzzle & Brain Challenge",
+  "description": "A minimalist directional arrow-removal puzzle game with 500 mathematically validated levels, smooth exit animations, hints, daily challenges, and persistent progress. Developed By Nitin Gupta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
